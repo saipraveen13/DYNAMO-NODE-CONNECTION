@@ -32,7 +32,20 @@
   <img src="COUNTING ITEMS IN A LIST.png" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/03-LIST FIRST AND LAST ELEMENT-8A2BE2?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="LIST FIRST AND LAST ELEMENT.png" width="100%">
+</p>
 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/03-FILTER BY BOOLEANT-8A2BE2?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="FILTER BY BOOLEAN.png" width="100%">
+</p>
 
 <p align="center">
   ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
