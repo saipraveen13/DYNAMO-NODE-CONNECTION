@@ -1,6 +1,32 @@
-# DYNAMO-NODE-CONNECTION
+# ⚡ DYNAMO NODE CONNECTION
 <p align="center">
-  <img src="ADDITION OF 2 NUMBERS.png" width="1000">
-  <img src="SUM OF MULTIPLE NUMBERS.png" width="1000">
-  <img src="LIST INDEXING.png" width="1000">
+  <img src="https://img.shields.io/badge/01-ADDITION_OF_2_NUMBERS-00A3E0?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="ADDITION OF 2 NUMBERS.png" width="100%">
+</p>
+
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/02-SUM_OF_MULTIPLE_NUMBERS-8A2BE2?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="SUM OF MULTIPLE NUMBERS.png" width="100%">
+</p>
+
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/03-LIST_INDEXING-2E8B57?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="LIST INDEXING.png" width="100%">
+</p>
+
+
+<p align="center">
+  ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
+  <br>
+  **⚡ LEARN • PRACTICE • AUTOMATE ⚡**
 </p>
